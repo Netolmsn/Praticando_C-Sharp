@@ -1,0 +1,15 @@
+/Users/neto/WorkSpace/revisando/praticando_POO/bin/Debug/net10.0/praticando_POO
+/Users/neto/WorkSpace/revisando/praticando_POO/bin/Debug/net10.0/praticando_POO.deps.json
+/Users/neto/WorkSpace/revisando/praticando_POO/bin/Debug/net10.0/praticando_POO.runtimeconfig.json
+/Users/neto/WorkSpace/revisando/praticando_POO/bin/Debug/net10.0/praticando_POO.dll
+/Users/neto/WorkSpace/revisando/praticando_POO/bin/Debug/net10.0/praticando_POO.pdb
+/Users/neto/WorkSpace/revisando/praticando_POO/obj/Debug/net10.0/praticando_POO.GeneratedMSBuildEditorConfig.editorconfig
+/Users/neto/WorkSpace/revisando/praticando_POO/obj/Debug/net10.0/praticando_POO.AssemblyInfoInputs.cache
+/Users/neto/WorkSpace/revisando/praticando_POO/obj/Debug/net10.0/praticando_POO.AssemblyInfo.cs
+/Users/neto/WorkSpace/revisando/praticando_POO/obj/Debug/net10.0/praticando_POO.csproj.CoreCompileInputs.cache
+/Users/neto/WorkSpace/revisando/praticando_POO/obj/Debug/net10.0/praticando_POO.sourcelink.json
+/Users/neto/WorkSpace/revisando/praticando_POO/obj/Debug/net10.0/praticando_POO.dll
+/Users/neto/WorkSpace/revisando/praticando_POO/obj/Debug/net10.0/refint/praticando_POO.dll
+/Users/neto/WorkSpace/revisando/praticando_POO/obj/Debug/net10.0/praticando_POO.pdb
+/Users/neto/WorkSpace/revisando/praticando_POO/obj/Debug/net10.0/praticando_POO.genruntimeconfig.cache
+/Users/neto/WorkSpace/revisando/praticando_POO/obj/Debug/net10.0/ref/praticando_POO.dll
