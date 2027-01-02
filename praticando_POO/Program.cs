@@ -39,9 +39,22 @@ retangulo.CalcularArea();*/
 filme.ExibirResultado(14);
 filme.ExibirResultado(20);*/
 
-Pedido pedido = new Pedido("001", "Ana Silva", "Pendente");
+/*Pedido pedido = new Pedido("001", "Ana Silva", "Pendente");
 pedido.ExibirPedido();
 pedido.AtualizarStatus("Pendente");
 pedido.AtualizarStatus("Enviado");
-pedido.ExibirPedido();
+pedido.ExibirPedido();*/
 
+/*Consulta reagendamento = new Consulta("Neto", "Ana Maria", new DateTime(2030, 1, 1));
+reagendamento.ExibirResumo();
+reagendamento.Reagendar(new DateTime(2030, 1, 15));
+reagendamento.ExibirResumo();*/
+
+/*InformacaoTecnica info = new InformacaoTecnica(1500, "Windows/Mac");
+ProdutoDigital produto = new ProdutoDigital("Photoshop", 89.99, info);
+produto.ExibirDetalhes();*/
+
+Produto produto = new Produto("Caneta Azul", 20);
+produto.Retirar(5);
+produto.ExibirEstoque();
+produto.Retirar(30);
